@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.btn-start{
+    width: 200px;
+    height: 100px;
+    margin-right: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.score{
+    width: 200px;
+    height: 100px;
+    background-color: #89f7fe;
+    font-size: 50px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.main{
+    width: 100%;
+    height: 1000px;
+background: linear-gradient(135deg, #89f7fe, #66a6ff);
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+}
+
+.game-zone{
+    width: 700px;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(7,100px);
+    grid-template-rows:repeat(10,100px);
+    justify-content: center;
+    border: 2px solid black;
+}
+
+.game-zone>div{
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.game-zone img{
+    width: 100px;
+    height: 100px;
+}
+
+.result{
+    width: 1000PX;
+    height: 300PX;
+    position: absolute;
+    background-color: black;
+    font-size: large;
+    color: aliceblue;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    display: none;
+}
